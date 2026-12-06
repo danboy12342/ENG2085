@@ -1,0 +1,148 @@
+
+=== Topic recurrence (part level) ===
+                                               label  hits  papers  p_appear  p_lo  p_hi  teaching_examples
+                                       Buckingham Pi     3       6      0.41  0.16  0.68                  5
+                          Similitude / model scaling     1       6      0.22  0.04  0.45                  5
+                           Conservation of mass (CV)     3       6      0.52  0.26  0.79                  5
+                            Linear momentum CV force     4       6      0.65  0.39  0.89                  9
+                Fluid-property & definition concepts     4       6      0.72  0.47  0.93                  0
+      Dimensionless numbers (Re, Eu, Kn...) concepts     3       6      0.63  0.36  0.87                  0
+                            Dimensions / homogeneity     0       6      0.18  0.02  0.40                  5
+                Viscosity / shear-stress calculation     0       6      0.18  0.02  0.40                  1
+                    Manometer / multi-fluid pressure     5       5      0.79  0.54  0.97                  6
+                    Gate: resultant force and/or CoP     5       5      0.79  0.54  0.97                  4
+        Gate: moment about hinge / opening condition     4       5      0.58  0.29  0.85                  7
+    Statics concepts (Pascal, depth, CoP, gauge/abs)     2       5      0.46  0.18  0.75                  0
+                      Pressure vs depth / atmosphere     0       5      0.21  0.03  0.46                  4
+                 Continuity (velocities / flow rate)     3       5      0.57  0.28  0.84                  0
+               Bernoulli: pressure / head at a point     4       5      0.68  0.40  0.92                  1
+Flow characteristics concepts (steady, inviscid, Re)     3       5      0.61  0.32  0.87                  1
+                         Pitot-static / C-D duct lab     3       5      0.54  0.25  0.82                  1
+                         Siphon / friction head loss     1       5      0.29  0.06  0.56                  1
+          Nozzle flange force (momentum + Bernoulli)     2       5      0.50  0.21  0.78                  0
+                        Cavitation / vapour pressure     1       5      0.32  0.08  0.60                  0
+                     Bernoulli + manometer / Venturi     2       5      0.53  0.24  0.81                  7
+   Bernoulli: flow rate / height in pipe-tank system     1       5      0.36  0.11  0.64                 11
+
+=== Family recurrence (problem level) ===
+                                              label  hits  papers  p_appear  p_lo  p_hi  teaching                             sizes
+      Momentum CV force (tap/nozzle/elbow/bend/tee)     4       6      0.65  0.39  0.89         9           [8.0, 18.0, 10.0, 10.0]
+  Dimensional analysis (Buckingham Pi + similitude)     3       6      0.41  0.16  0.68        10       [10.0, 10.0, 6.0, 6.0, 8.0]
+          Continuity only (tank/syringe/jet engine)     0       6      0.18  0.02  0.40         5                                []
+            Viscosity / shear stress between plates     0       6      0.18  0.02  0.40         1                                []
+                     Dimensions / homogeneity check     0       6      0.18  0.02  0.40         5                                []
+                   Manometer / multi-fluid pressure     5       5      0.79  0.54  0.97         6    [4.5, 4.0, 8.0, 8.0, 8.0, 4.0]
+          Submerged gate (force, CoP, hinge moment)     5       5      0.79  0.54  0.97        11 [7.5, 6.0, 10.0, 12.0, 10.0, 4.0]
+                     Pressure vs depth / atmosphere     0       5      0.21  0.03  0.46         4                             [2.2]
+Nozzle/pipe: velocities -> pressure (+flange force)     3       5      0.53  0.25  0.81         1                  [6.0, 6.0, 20.0]
+              Tank/pipe system: flow rate or height     1       5      0.36  0.11  0.64        11             [4.5, 6.0, 5.2, 10.0]
+               Venturi / contraction with manometer     1       5      0.32  0.08  0.60         7                       [6.0, 10.0]
+                   Siphon (with friction head loss)     1       5      0.29  0.06  0.56         1                            [10.0]
+                             Cavitation at a throat     1       5      0.32  0.08  0.60         0                             [6.0]
+                   Continuity only (branching flow)     1       5      0.25  0.04  0.51         0                             [8.0]
+
+=== Slot probabilities ===
+Q1.11          B1_momentum 49% | B1_DA 38% | B1_continuity 5% | B1_dims 5%
+Q1.12          B1_momentum 49% | B1_DA 38% | B1_continuity 5% | B1_dims 5%
+Q2.5           ST_manometer 48% | ST_gate 44% | ST_pressure_depth 9%
+Q2.6           ST_manometer 48% | ST_gate 44% | ST_pressure_depth 9%
+Q2.7 (2/2/1)   ST_gate 55% | ST_manometer 42% | ST_pressure_depth 3%
+Q2.8           ST_gate 55% | ST_manometer 42% | ST_pressure_depth 3%
+Q3 A (6/2/2)   BE_bern_manometer 28% | BE_bern_flow 27% | BE_siphon_loss 19% | BE_bern_pressure 15%
+Q3 B (4/3/3)   BE_bern_manometer 29% | BE_bern_flow 28% | BE_siphon_loss 18% | BE_bern_pressure 12%
+
+=== Most likely paper ===
+        slot            family                                             label  slot_prob  pair_prob
+       Q1.11       B1_momentum     Momentum CV force (tap/nozzle/elbow/bend/tee)      0.489      0.607
+       Q1.12             B1_DA Dimensional analysis (Buckingham Pi + similitude)      0.379      0.607
+        Q2.5      ST_manometer                  Manometer / multi-fluid pressure      0.477      0.726
+        Q2.6           ST_gate         Submerged gate (force, CoP, hinge moment)      0.437      0.726
+Q2.7 (2/2/1)      ST_manometer                  Manometer / multi-fluid pressure      0.420      0.897
+        Q2.8           ST_gate         Submerged gate (force, CoP, hinge moment)      0.553      0.897
+Q3 A (6/2/2) BE_bern_manometer              Venturi / contraction with manometer      0.282      0.199
+Q3 B (4/3/3)      BE_bern_flow             Tank/pipe system: flow rate or height      0.279      0.199
+
+=== Regularities ===
+                                                               rule  hits  of  chance
+           Statics question contains a manometer AND a gate problem     5   5     NaN
+                    Manometer problem comes before the gate problem     5   5 0.03125
+Block 1 question has a momentum or dimensional-analysis calculation     6   6     NaN
+                   Block 1 question has a momentum CV force problem     4   6     NaN
+                Block 1 question has a dimensional-analysis problem     3   6     NaN
+    Bernoulli question has a pipe/tank/nozzle Bernoulli calculation     5   5     NaN
+                          Pitot-static / duct lab explanation asked     3   5     NaN
+
+=== Back-test ===
+         captured               random_baseline            
+k               1      2      3               1     2     3
+target                                                     
+2022 Dec     39.0   67.0   79.0            23.0  47.0  70.0
+2023 Dec     20.0   88.0   88.0            23.0  46.0  70.0
+2024 Dec     19.0  100.0  100.0            23.0  45.0  70.0
+2025 Dec     50.0   67.0  100.0            23.0  47.0  71.0
+  target block               top  captured
+2022 Dec    B1             B1_DA  0.600000
+2022 Dec    ST           ST_gate  0.555556
+2022 Dec    BE      BE_bern_flow  0.000000
+2023 Dec    B1             B1_DA  0.000000
+2023 Dec    ST           ST_gate  0.600000
+2023 Dec    BE      BE_bern_flow  0.000000
+2024 Dec    B1       B1_momentum  0.000000
+2024 Dec    ST           ST_gate  0.555556
+2024 Dec    BE BE_bern_manometer  0.000000
+2025 Dec    B1       B1_momentum  1.000000
+2025 Dec    ST           ST_gate  0.500000
+2025 Dec    BE      BE_bern_flow  0.000000
+
+=== Mark twins summary ===
+ new_slot                                                topic  n
+Q1.1-1.10                 Fluid-property & definition concepts  7
+Q1.1-1.10       Dimensionless numbers (Re, Eu, Kn...) concepts  6
+Q1.1-1.10                                        Buckingham Pi  1
+Q1.1-1.10                            Conservation of mass (CV)  1
+ Q2.1-2.4     Statics concepts (Pascal, depth, CoP, gauge/abs)  3
+ Q2.1-2.4         Gate: moment about hinge / opening condition  1
+ Q2.1-2.4                     Manometer / multi-fluid pressure  1
+     Q2.5                     Gate: resultant force and/or CoP  5
+     Q2.5         Gate: moment about hinge / opening condition  1
+     Q2.5                     Manometer / multi-fluid pressure  1
+     Q2.6                     Gate: resultant force and/or CoP  5
+     Q2.6         Gate: moment about hinge / opening condition  1
+     Q2.6                     Manometer / multi-fluid pressure  1
+  Q2.7(a)     Statics concepts (Pascal, depth, CoP, gauge/abs)  3
+  Q2.7(a)                     Gate: resultant force and/or CoP  2
+  Q2.7(a)         Gate: moment about hinge / opening condition  1
+  Q2.7(a)                     Manometer / multi-fluid pressure  1
+  Q2.7(a)                       Pressure vs depth / atmosphere  1
+  Q2.7(b)     Statics concepts (Pascal, depth, CoP, gauge/abs)  3
+  Q2.7(b)                     Gate: resultant force and/or CoP  2
+  Q2.7(b)         Gate: moment about hinge / opening condition  1
+  Q2.7(b)                     Manometer / multi-fluid pressure  1
+  Q2.7(b)                       Pressure vs depth / atmosphere  1
+     Q2.8                     Manometer / multi-fluid pressure  2
+  Q3 A(i)                Bernoulli: pressure / head at a point  2
+  Q3 A(i)                      Bernoulli + manometer / Venturi  1
+  Q3 A(i)    Bernoulli: flow rate / height in pipe-tank system  1
+  Q3 A(i)                         Cavitation / vapour pressure  1
+ Q3 A(ii)                          Pitot-static / C-D duct lab  7
+ Q3 A(ii) Flow characteristics concepts (steady, inviscid, Re)  3
+ Q3 A(ii)                  Continuity (velocities / flow rate)  2
+ Q3 A(ii)                          Siphon / friction head loss  1
+Q3 A(iii)                          Pitot-static / C-D duct lab  7
+Q3 A(iii) Flow characteristics concepts (steady, inviscid, Re)  3
+Q3 A(iii)                  Continuity (velocities / flow rate)  2
+Q3 A(iii)                          Siphon / friction head loss  1
+  Q3 B(i)                      Bernoulli + manometer / Venturi  2
+  Q3 B(i)    Bernoulli: flow rate / height in pipe-tank system  2
+  Q3 B(i)                  Continuity (velocities / flow rate)  1
+ Q3 B(ii)                Bernoulli: pressure / head at a point  2
+ Q3 B(ii)                  Continuity (velocities / flow rate)  2
+ Q3 B(ii)    Bernoulli: flow rate / height in pipe-tank system  1
+ Q3 B(ii)           Nozzle flange force (momentum + Bernoulli)  1
+ Q3 B(ii)                          Siphon / friction head loss  1
+Q3 B(iii)                Bernoulli: pressure / head at a point  2
+Q3 B(iii)                  Continuity (velocities / flow rate)  2
+Q3 B(iii)    Bernoulli: flow rate / height in pipe-tank system  1
+Q3 B(iii)           Nozzle flange force (momentum + Bernoulli)  1
+Q3 B(iii)                          Siphon / friction head loss  1
+{'backtest_top1_mean': 0.3175925925925926, 'backtest_top2_mean': 0.8020833333333334, 'backtest_top3_mean': 0.9166666666666666, 'baseline_top1_mean': 0.23104207175925925, 'baseline_top2_mean': 0.46092766203703706, 'baseline_top3_mean': 0.7016427083333334}

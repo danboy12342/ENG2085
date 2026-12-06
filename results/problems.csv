@@ -1,0 +1,35 @@
+problem,paper,year,session,question,block,calc_marks,lead_part,parts,scenario,fmt,family
+2017 (slides)|Q3|c,2017 (slides),2017,slides,Q3,ST,7.5,7.5,c,"gate held by cable, hinged A",written,ST_gate
+2017 (slides)|Q4|c,2017 (slides),2017,slides,Q4,BE,4.5,4.5,c,"vertical variable-area pipe, gauges",written,BE_bern_flow
+2018 (slides)|Q3|a,2018 (slides),2018,slides,Q3,ST,2.25,2.25,a,"ear pop, 46 m lift",written,ST_pressure_depth
+2018 (slides)|Q3|b,2018 (slides),2018,slides,Q3,ST,4.5,4.5,b,"two pipes, SG 2.6 gauge fluid",written,ST_manometer
+2018 (slides)|Q4|c,2018 (slides),2018,slides,Q4,BE,6.0,6.0,c,max Q before tube A overflows,written,BE_bern_flow
+2019 (slides)|Q4|b,2019 (slides),2019,slides,Q4,BE,5.25,5.25,b,flow rate from large tank,written,BE_bern_flow
+2019 (slides)|Q4|c,2019 (slides),2019,slides,Q4,BE,6.0,6.0,c,variable pipe manometer H,written,BE_bern_manometer
+2020 Dec|Q1|a,2020 Dec,2020,main,Q1,B1,10.0,10.0,a,centrifugal pump power,written,B1_DA
+2020 Dec|Q1|b,2020 Dec,2020,main,Q1,B1,10.0,10.0,b,pump model -> gasoline pump,written,B1_DA
+2020 Dec|Q2|a,2020 Dec,2020,main,Q2,ST,4.0,4.0,a.i,rocket tank mercury manometer,written,ST_manometer
+2020 Dec|Q2|b,2020 Dec,2020,main,Q2,ST,6.0,3.0,"b.i, b.ii",butterfly valve under 9g; torque to keep valve shut,written,ST_gate
+2020 Dec|Q3|a,2020 Dec,2020,main,Q3,BE,8.0,3.0,"a.i, a.ii, a.iii",blood flow total Q; aorta velocity; carotid area,written,BE_continuity
+2020 Dec|Q3|b,2020 Dec,2020,main,Q3,BE,6.0,6.0,b.i,heart pressure via Bernoulli,written,BE_bern_pressure
+2022 Dec|Q1|a,2022 Dec,2022,main,Q1,B1,6.0,2.0,"a.i, a.ii, a.iii",wave period: variables & dims; wave period: Pi form; wave period: neglect Y,written,B1_DA
+2022 Dec|Q1|b,2022 Dec,2022,main,Q1,B1,6.0,2.0,"b.i, b.ii, b.iii",beam vibration: variables & dims; beam vibration: Pi form; beam vibration: EI product,written,B1_DA
+2022 Dec|Q1|c,2022 Dec,2022,main,Q1,B1,8.0,3.0,"c.i, c.ii, c.iii",reducing bend V2; reducing bend Fy; reducing bend Fx,written,B1_momentum
+2022 Dec|Q2|a,2022 Dec,2022,main,Q2,ST,8.0,4.0,"a.i, a.ii",piston + U-tube pressure; force on piston,written,ST_manometer
+2022 Dec|Q2|b,2022 Dec,2022,main,Q2,ST,10.0,4.0,"b.ii, b.iii, b.iv",glycerine force + CoP; water force + CoP in h; h for zero force at B,written,ST_gate
+2022 Dec|Q3|b,2022 Dec,2022,main,Q3,BE,10.0,5.0,"b.i, b.ii, b.iii",siphon V2 expression; siphon flow rate; siphon with friction,written,BE_siphon_loss
+2022 Dec|Q3|c,2022 Dec,2022,main,Q3,BE,6.0,3.0,"c.i, c.ii",fire hose inlet pressure; fire hose flange bolt force,written,BE_bern_pressure
+2023 Dec|Q1|b,2023 Dec,2023,main,Q1,B1,18.0,10.0,"b.i, b.ii, b.iii","T-junction CV sketch; T-junction V2, V3; T-junction Fx, Fy",written,B1_momentum
+2023 Dec|Q2|a,2023 Dec,2023,main,Q2,ST,8.0,8.0,a,seabed shell manometer -> patm,written,ST_manometer
+2023 Dec|Q2|b,2023 Dec,2023,main,Q2,ST,12.0,4.0,"b.i, b.ii, b.iii, b.iv",CoP in terms of h; force in terms of h; h to open (bottom hinge); h to open (top hinge),written,ST_gate
+2023 Dec|Q3|a,2023 Dec,2023,main,Q3,BE,6.0,6.0,a,tank height for throat cavitation,written,BE_cavitation
+2023 Dec|Q3|b,2023 Dec,2023,main,Q3,BE,10.0,4.0,"b.i, b.ii, b.iii",velocity ratio; pressure difference from manometers; flow rate,written,BE_bern_manometer
+2024 Dec|Q1|e,2024 Dec,2024,main,Q1,B1,8.0,8.0,e,propeller thrust Pi groups,written,B1_DA
+2024 Dec|Q2|a,2024 Dec,2024,main,Q2,ST,8.0,5.0,"a.i, a.ii",differential manometer expression; pressure drop number,written,ST_manometer
+2024 Dec|Q2|b,2024 Dec,2024,main,Q2,ST,10.0,4.0,"b.i, b.ii, b.iii",CoP on hinged gate; force on gate; force at bottom to keep closed,written,ST_gate
+2024 Dec|Q3|c,2024 Dec,2024,main,Q3,BE,10.0,4.0,"c.i, c.ii, c.iii",pressurised tank: rise height; flow rate; static pressure in horizontal pipe,written,BE_bern_flow
+2024 Resit|Q1|d,2024 Resit,2024,resit,Q1,B1,10.0,10.0,d,"tap reaction forces x, z (with weight)",written,B1_momentum
+2025 Dec|Q1|1.6,2025 Dec,2025,main,Q1,B1,10.0,8.0,"1.6A, 1.6B",tap V2; tap flange forces (abs inlet p),written,B1_momentum
+2025 Dec|Q2|2.7,2025 Dec,2025,main,Q2,ST,4.0,4.0,2.7,pressure at A: oil/water/air,mcq_calc,ST_manometer
+2025 Dec|Q2|2.8,2025 Dec,2025,main,Q2,ST,4.0,4.0,2.8,force on vertical gate,mcq_calc,ST_gate
+2025 Dec|Q2|2.9,2025 Dec,2025,main,Q2,BE,20.0,6.0,"2.9.i, 2.9.ii, 2.9.iii, 2.9.iv","nozzle V1, V2; gauge + abs p1 with assumptions; nozzle flange force; manometer -> jet velocity",written,BE_bern_pressure

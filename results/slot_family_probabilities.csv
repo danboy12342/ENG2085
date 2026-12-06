@@ -1,0 +1,35 @@
+slot,q,slot_marks,family,label,score,prob
+Q1.11,Q1,5,B1_momentum,Momentum CV force (tap/nozzle/elbow/bend/tee),0.6099941341839141,0.48871145263888716
+Q1.11,Q1,5,B1_DA,Dimensional analysis (Buckingham Pi + similitude),0.47346785761944793,0.3793301468129496
+Q1.11,Q1,5,B1_continuity,Continuity only (tank/syringe/jet engine),0.06390527979960248,0.05119924991400326
+Q1.11,Q1,5,B1_viscosity,Viscosity / shear stress between plates,0.03689573049493885,0.02955990072015671
+Q1.11,Q1,5,B1_dims,Dimensions / homogeneity check,0.06390527979960248,0.05119924991400326
+Q1.12,Q1,5,B1_momentum,Momentum CV force (tap/nozzle/elbow/bend/tee),0.6099941341839141,0.48871145263888716
+Q1.12,Q1,5,B1_DA,Dimensional analysis (Buckingham Pi + similitude),0.47346785761944793,0.3793301468129496
+Q1.12,Q1,5,B1_continuity,Continuity only (tank/syringe/jet engine),0.06390527979960248,0.05119924991400326
+Q1.12,Q1,5,B1_viscosity,Viscosity / shear stress between plates,0.03689573049493885,0.02955990072015671
+Q1.12,Q1,5,B1_dims,Dimensions / homogeneity check,0.06390527979960248,0.05119924991400326
+Q2.5,Q2,3,ST_manometer,Manometer / multi-fluid pressure,0.6504865433010705,0.47673872842184234
+Q2.5,Q2,3,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.5963547777090469,0.4370657953514557
+Q2.5,Q2,3,ST_pressure_depth,Pressure vs depth / atmosphere,0.11760948720172847,0.08619547622670198
+Q2.6,Q2,3,ST_manometer,Manometer / multi-fluid pressure,0.6504865433010705,0.47673872842184234
+Q2.6,Q2,3,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.5963547777090469,0.4370657953514557
+Q2.6,Q2,3,ST_pressure_depth,Pressure vs depth / atmosphere,0.11760948720172847,0.08619547622670198
+Q2.7 (2/2/1),Q2,5,ST_manometer,Manometer / multi-fluid pressure,0.7055959439868117,0.4200706633799098
+Q2.7 (2/2/1),Q2,5,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.928220214065936,0.5526081667677607
+Q2.7 (2/2/1),Q2,5,ST_pressure_depth,Pressure vs depth / atmosphere,0.04589158042522911,0.027321169852329526
+Q2.8,Q2,5,ST_manometer,Manometer / multi-fluid pressure,0.7055959439868117,0.4200706633799098
+Q2.8,Q2,5,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.928220214065936,0.5526081667677607
+Q2.8,Q2,5,ST_pressure_depth,Pressure vs depth / atmosphere,0.04589158042522911,0.027321169852329526
+Q3 A (6/2/2),Q3,10,BE_bern_pressure,Nozzle/pipe: velocities -> pressure (+flange force),0.08929331783818727,0.14798663217848246
+Q3 A (6/2/2),Q3,10,BE_bern_flow,Tank/pipe system: flow rate or height,0.1628719078089609,0.26992910216204946
+Q3 A (6/2/2),Q3,10,BE_bern_manometer,Venturi / contraction with manometer,0.1702844378663658,0.28221395600861576
+Q3 A (6/2/2),Q3,10,BE_siphon_loss,Siphon (with friction head loss),0.11516670412198697,0.19086683186073666
+Q3 A (6/2/2),Q3,10,BE_cavitation,Cavitation at a throat,0.05637127270248696,0.09342462572589318
+Q3 A (6/2/2),Q3,10,BE_continuity,Continuity only (branching flow),0.009400088159631627,0.015578852064222435
+Q3 B (4/3/3),Q3,10,BE_bern_pressure,Nozzle/pipe: velocities -> pressure (+flange force),0.07239956941597181,0.12233803855506101
+Q3 B (4/3/3),Q3,10,BE_bern_flow,Tank/pipe system: flow rate or height,0.16500282322007517,0.278815494506771
+Q3 B (4/3/3),Q3,10,BE_bern_manometer,Venturi / contraction with manometer,0.1702844378663658,0.28774016604063696
+Q3 B (4/3/3),Q3,10,BE_siphon_loss,Siphon (with friction head loss),0.10764318631685708,0.1818913618416651
+Q3 B (4/3/3),Q3,10,BE_cavitation,Cavitation at a throat,0.028816014633457954,0.04869220546018163
+Q3 B (4/3/3),Q3,10,BE_continuity,Continuity only (branching flow),0.047653299900674094,0.08052273359568432

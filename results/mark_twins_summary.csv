@@ -1,0 +1,50 @@
+new_slot,topic,n
+Q1.1-1.10,Fluid-property & definition concepts,7
+Q1.1-1.10,"Dimensionless numbers (Re, Eu, Kn...) concepts",6
+Q1.1-1.10,Buckingham Pi,1
+Q1.1-1.10,Conservation of mass (CV),1
+Q2.1-2.4,"Statics concepts (Pascal, depth, CoP, gauge/abs)",3
+Q2.1-2.4,Gate: moment about hinge / opening condition,1
+Q2.1-2.4,Manometer / multi-fluid pressure,1
+Q2.5,Gate: resultant force and/or CoP,5
+Q2.5,Gate: moment about hinge / opening condition,1
+Q2.5,Manometer / multi-fluid pressure,1
+Q2.6,Gate: resultant force and/or CoP,5
+Q2.6,Gate: moment about hinge / opening condition,1
+Q2.6,Manometer / multi-fluid pressure,1
+Q2.7(a),"Statics concepts (Pascal, depth, CoP, gauge/abs)",3
+Q2.7(a),Gate: resultant force and/or CoP,2
+Q2.7(a),Gate: moment about hinge / opening condition,1
+Q2.7(a),Manometer / multi-fluid pressure,1
+Q2.7(a),Pressure vs depth / atmosphere,1
+Q2.7(b),"Statics concepts (Pascal, depth, CoP, gauge/abs)",3
+Q2.7(b),Gate: resultant force and/or CoP,2
+Q2.7(b),Gate: moment about hinge / opening condition,1
+Q2.7(b),Manometer / multi-fluid pressure,1
+Q2.7(b),Pressure vs depth / atmosphere,1
+Q2.8,Manometer / multi-fluid pressure,2
+Q3 A(i),Bernoulli: pressure / head at a point,2
+Q3 A(i),Bernoulli + manometer / Venturi,1
+Q3 A(i),Bernoulli: flow rate / height in pipe-tank system,1
+Q3 A(i),Cavitation / vapour pressure,1
+Q3 A(ii),Pitot-static / C-D duct lab,7
+Q3 A(ii),"Flow characteristics concepts (steady, inviscid, Re)",3
+Q3 A(ii),Continuity (velocities / flow rate),2
+Q3 A(ii),Siphon / friction head loss,1
+Q3 A(iii),Pitot-static / C-D duct lab,7
+Q3 A(iii),"Flow characteristics concepts (steady, inviscid, Re)",3
+Q3 A(iii),Continuity (velocities / flow rate),2
+Q3 A(iii),Siphon / friction head loss,1
+Q3 B(i),Bernoulli + manometer / Venturi,2
+Q3 B(i),Bernoulli: flow rate / height in pipe-tank system,2
+Q3 B(i),Continuity (velocities / flow rate),1
+Q3 B(ii),Bernoulli: pressure / head at a point,2
+Q3 B(ii),Continuity (velocities / flow rate),2
+Q3 B(ii),Bernoulli: flow rate / height in pipe-tank system,1
+Q3 B(ii),Nozzle flange force (momentum + Bernoulli),1
+Q3 B(ii),Siphon / friction head loss,1
+Q3 B(iii),Bernoulli: pressure / head at a point,2
+Q3 B(iii),Continuity (velocities / flow rate),2
+Q3 B(iii),Bernoulli: flow rate / height in pipe-tank system,1
+Q3 B(iii),Nozzle flange force (momentum + Bernoulli),1
+Q3 B(iii),Siphon / friction head loss,1

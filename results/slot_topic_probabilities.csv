@@ -1,0 +1,159 @@
+slot,q,slot_marks,topic,label,score,prob
+Q1.1,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.1,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.1,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.1,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.1,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.1,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.1,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.1,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.2,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.2,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.2,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.2,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.2,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.2,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.2,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.2,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.3,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.3,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.3,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.3,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.3,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.3,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.3,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.3,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.4,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.4,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.4,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.4,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.4,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.4,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.4,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.4,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.5,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.5,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.5,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.5,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.5,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.5,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.5,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.5,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.6,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.6,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.6,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.6,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.6,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.6,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.6,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.6,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.7,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.7,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.7,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.7,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.7,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.7,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.7,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.7,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.8,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.8,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.8,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.8,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.8,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.8,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.8,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.8,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.9,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.9,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.9,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.9,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.9,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.9,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.9,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.9,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.10,Q1,1,B1_buckingham,Buckingham Pi,0.016467769794183792,0.053202623832447865
+Q1.10,Q1,1,B1_similitude,Similitude / model scaling,7.96639727430879e-07,2.5737136405354726e-06
+Q1.10,Q1,1,B1_continuity,Conservation of mass (CV),0.04521115734409334,0.14606423500387714
+Q1.10,Q1,1,B1_momentum,Linear momentum CV force,0.0007981183518893403,0.0025784906505274844
+Q1.10,Q1,1,B1_concepts,Fluid-property & definition concepts,0.11868147428716222,0.3834256800584077
+Q1.10,Q1,1,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.12632095729105275,0.40810665056079576
+Q1.10,Q1,1,B1_dims,Dimensions / homogeneity,0.0012990172837186102,0.004196750911707461
+Q1.10,Q1,1,B1_viscosity,Viscosity / shear-stress calculation,0.0007499879784369162,0.0024229952685961105
+Q1.11,Q1,5,B1_buckingham,Buckingham Pi,0.14820055056034626,0.11992423220620906
+Q1.11,Q1,5,B1_similitude,Similitude / model scaling,0.11515116302762024,0.09318059050068282
+Q1.11,Q1,5,B1_continuity,Conservation of mass (CV),0.25728669667762744,0.20819699683485562
+Q1.11,Q1,5,B1_momentum,Linear momentum CV force,0.5853421680025241,0.47366025166712805
+Q1.11,Q1,5,B1_concepts,Fluid-property & definition concepts,0.01584432701867291,0.012821266488917168
+Q1.11,Q1,5,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.01150969204561644,0.009313669728496846
+Q1.11,Q1,5,B1_dims,Dimensions / homogeneity,0.0649508641859305,0.05255839124197974
+Q1.11,Q1,5,B1_viscosity,Viscosity / shear-stress calculation,0.037499398921845804,0.030344601331730673
+Q1.12,Q1,5,B1_buckingham,Buckingham Pi,0.14820055056034626,0.11992423220620906
+Q1.12,Q1,5,B1_similitude,Similitude / model scaling,0.11515116302762024,0.09318059050068282
+Q1.12,Q1,5,B1_continuity,Conservation of mass (CV),0.25728669667762744,0.20819699683485562
+Q1.12,Q1,5,B1_momentum,Linear momentum CV force,0.5853421680025241,0.47366025166712805
+Q1.12,Q1,5,B1_concepts,Fluid-property & definition concepts,0.01584432701867291,0.012821266488917168
+Q1.12,Q1,5,B1_dimnumbers,"Dimensionless numbers (Re, Eu, Kn...) concepts",0.01150969204561644,0.009313669728496846
+Q1.12,Q1,5,B1_dims,Dimensions / homogeneity,0.0649508641859305,0.05255839124197974
+Q1.12,Q1,5,B1_viscosity,Viscosity / shear-stress calculation,0.037499398921845804,0.030344601331730673
+Q2.1,Q2,1,ST_manometer,Manometer / multi-fluid pressure,0.01372717694033406,0.14239683575190012
+Q2.1,Q2,1,ST_gate_force,Gate: resultant force and/or CoP,0.003785772400213175,0.03927114897770912
+Q2.1,Q2,1,ST_gate_moment,Gate: moment about hinge / opening condition,0.009866194147156542,0.10234550290824902
+Q2.1,Q2,1,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.04866240051674139,0.5047922004498452
+Q2.1,Q2,1,ST_pressure_depth,Pressure vs depth / atmosphere,0.0015320132183986091,0.015892112091092325
+Q2.1,Q2,1,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.01882729935413172,0.19530219982120425
+Q2.2,Q2,1,ST_manometer,Manometer / multi-fluid pressure,0.01372717694033406,0.14239683575190012
+Q2.2,Q2,1,ST_gate_force,Gate: resultant force and/or CoP,0.003785772400213175,0.03927114897770912
+Q2.2,Q2,1,ST_gate_moment,Gate: moment about hinge / opening condition,0.009866194147156542,0.10234550290824902
+Q2.2,Q2,1,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.04866240051674139,0.5047922004498452
+Q2.2,Q2,1,ST_pressure_depth,Pressure vs depth / atmosphere,0.0015320132183986091,0.015892112091092325
+Q2.2,Q2,1,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.01882729935413172,0.19530219982120425
+Q2.3,Q2,1,ST_manometer,Manometer / multi-fluid pressure,0.01372717694033406,0.14239683575190012
+Q2.3,Q2,1,ST_gate_force,Gate: resultant force and/or CoP,0.003785772400213175,0.03927114897770912
+Q2.3,Q2,1,ST_gate_moment,Gate: moment about hinge / opening condition,0.009866194147156542,0.10234550290824902
+Q2.3,Q2,1,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.04866240051674139,0.5047922004498452
+Q2.3,Q2,1,ST_pressure_depth,Pressure vs depth / atmosphere,0.0015320132183986091,0.015892112091092325
+Q2.3,Q2,1,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.01882729935413172,0.19530219982120425
+Q2.4,Q2,1,ST_manometer,Manometer / multi-fluid pressure,0.01372717694033406,0.14239683575190012
+Q2.4,Q2,1,ST_gate_force,Gate: resultant force and/or CoP,0.003785772400213175,0.03927114897770912
+Q2.4,Q2,1,ST_gate_moment,Gate: moment about hinge / opening condition,0.009866194147156542,0.10234550290824902
+Q2.4,Q2,1,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.04866240051674139,0.5047922004498452
+Q2.4,Q2,1,ST_pressure_depth,Pressure vs depth / atmosphere,0.0015320132183986091,0.015892112091092325
+Q2.4,Q2,1,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.01882729935413172,0.19530219982120425
+Q2.5,Q2,3,ST_manometer,Manometer / multi-fluid pressure,0.5175233154518529,0.2765925856666192
+Q2.5,Q2,3,ST_gate_force,Gate: resultant force and/or CoP,0.6671281077436928,0.3565495172533415
+Q2.5,Q2,3,ST_gate_moment,Gate: moment about hinge / opening condition,0.4727898440353482,0.25268458740738725
+Q2.5,Q2,3,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.015527159647201458,0.00829855797149567
+Q2.5,Q2,3,ST_pressure_depth,Pressure vs depth / atmosphere,0.19809877546416418,0.10587475170115646
+Q2.6,Q2,3,ST_manometer,Manometer / multi-fluid pressure,0.5175233154518529,0.2765925856666192
+Q2.6,Q2,3,ST_gate_force,Gate: resultant force and/or CoP,0.6671281077436928,0.3565495172533415
+Q2.6,Q2,3,ST_gate_moment,Gate: moment about hinge / opening condition,0.4727898440353482,0.25268458740738725
+Q2.6,Q2,3,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.015527159647201458,0.00829855797149567
+Q2.6,Q2,3,ST_pressure_depth,Pressure vs depth / atmosphere,0.19809877546416418,0.10587475170115646
+Q2.7 (a+b+c),Q2,5,ST_manometer,Manometer / multi-fluid pressure,0.6268371143099986,0.3486245210937303
+Q2.7 (a+b+c),Q2,5,ST_gate_force,Gate: resultant force and/or CoP,0.5468508813713528,0.3041390215664377
+Q2.7 (a+b+c),Q2,5,ST_gate_moment,Gate: moment about hinge / opening condition,0.5322303299963629,0.29600759060156434
+Q2.7 (a+b+c),Q2,5,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.012936650447079956,0.0071949051256078485
+Q2.7 (a+b+c),Q2,5,ST_pressure_depth,Pressure vs depth / atmosphere,0.07917435452423574,0.044033961612659774
+Q2.8,Q2,5,ST_manometer,Manometer / multi-fluid pressure,0.6268371143099986,0.3486245210937303
+Q2.8,Q2,5,ST_gate_force,Gate: resultant force and/or CoP,0.5468508813713528,0.3041390215664377
+Q2.8,Q2,5,ST_gate_moment,Gate: moment about hinge / opening condition,0.5322303299963629,0.29600759060156434
+Q2.8,Q2,5,ST_concepts,"Statics concepts (Pascal, depth, CoP, gauge/abs)",0.012936650447079956,0.0071949051256078485
+Q2.8,Q2,5,ST_pressure_depth,Pressure vs depth / atmosphere,0.07917435452423574,0.044033961612659774
+Q3 A (6/2/2),Q3,10,BE_continuity,Continuity (velocities / flow rate),0.055873380786343005,0.049378716868087084
+Q3 A (6/2/2),Q3,10,BE_bern_pressure,Bernoulli: pressure / head at a point,0.17225033670498296,0.1522281359546262
+Q3 A (6/2/2),Q3,10,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.012893113456356214,0.011394431300730434
+Q3 A (6/2/2),Q3,10,BE_pitot_lab,Pitot-static / C-D duct lab,0.006873420532298588,0.006074461247969217
+Q3 A (6/2/2),Q3,10,BE_siphon_loss,Siphon / friction head loss,0.07063634607115309,0.062425650357213223
+Q3 A (6/2/2),Q3,10,BE_flange,Nozzle flange force (momentum + Bernoulli),0.06491507863748967,0.057369417124902254
+Q3 A (6/2/2),Q3,10,BE_cavitation,Cavitation / vapour pressure,0.09898778721467903,0.08748154934391981
+Q3 A (6/2/2),Q3,10,BE_bern_manometer,Bernoulli + manometer / Venturi,0.3718125299594184,0.3285934265384719
+Q3 A (6/2/2),Q3,10,BE_bern_flow,Bernoulli: flow rate / height in pipe-tank system,0.2772856025366644,0.2450542112640799
+Q3 B (4/3/3),Q3,10,BE_continuity,Continuity (velocities / flow rate),0.055873380786343005,0.049378716868087084
+Q3 B (4/3/3),Q3,10,BE_bern_pressure,Bernoulli: pressure / head at a point,0.17225033670498296,0.1522281359546262
+Q3 B (4/3/3),Q3,10,BE_flowchar,"Flow characteristics concepts (steady, inviscid, Re)",0.012893113456356214,0.011394431300730434
+Q3 B (4/3/3),Q3,10,BE_pitot_lab,Pitot-static / C-D duct lab,0.006873420532298588,0.006074461247969217
+Q3 B (4/3/3),Q3,10,BE_siphon_loss,Siphon / friction head loss,0.07063634607115309,0.062425650357213223
+Q3 B (4/3/3),Q3,10,BE_flange,Nozzle flange force (momentum + Bernoulli),0.06491507863748967,0.057369417124902254
+Q3 B (4/3/3),Q3,10,BE_cavitation,Cavitation / vapour pressure,0.09898778721467903,0.08748154934391981
+Q3 B (4/3/3),Q3,10,BE_bern_manometer,Bernoulli + manometer / Venturi,0.3718125299594184,0.3285934265384719
+Q3 B (4/3/3),Q3,10,BE_bern_flow,Bernoulli: flow rate / height in pipe-tank system,0.2772856025366644,0.2450542112640799

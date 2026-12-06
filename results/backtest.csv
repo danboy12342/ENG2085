@@ -1,0 +1,37 @@
+target,block,k,n_families,captured,random_baseline,top
+2022 Dec,B1,1,5,0.6,0.19864999999999997,B1_DA
+2022 Dec,B1,2,5,1.0,0.39644999999999997,"B1_DA, B1_momentum"
+2022 Dec,B1,3,5,1.0,0.6069,"B1_DA, B1_momentum, B1_continuity"
+2022 Dec,ST,1,3,0.5555555555555556,0.3308055555555555,ST_gate
+2022 Dec,ST,2,3,1.0,0.6622222222222222,"ST_gate, ST_manometer"
+2022 Dec,ST,3,3,1.0,1.0,"ST_gate, ST_manometer, ST_pressure_depth"
+2022 Dec,BE,1,6,0.0,0.1631875,BE_bern_flow
+2022 Dec,BE,2,6,0.0,0.33709375,"BE_bern_flow, BE_bern_manometer"
+2022 Dec,BE,3,6,0.375,0.50240625,"BE_bern_flow, BE_bern_manometer, BE_bern_pressure"
+2023 Dec,B1,1,5,0.0,0.194,B1_DA
+2023 Dec,B1,2,5,1.0,0.378,"B1_DA, B1_momentum"
+2023 Dec,B1,3,5,1.0,0.6,"B1_DA, B1_momentum, B1_continuity"
+2023 Dec,ST,1,3,0.6,0.33065,ST_gate
+2023 Dec,ST,2,3,1.0,0.6623,"ST_gate, ST_manometer"
+2023 Dec,ST,3,3,1.0,1.0,"ST_gate, ST_manometer, ST_pressure_depth"
+2023 Dec,BE,1,6,0.0,0.16890625,BE_bern_flow
+2023 Dec,BE,2,6,0.625,0.32646875,"BE_bern_flow, BE_bern_manometer"
+2023 Dec,BE,3,6,0.625,0.49565625,"BE_bern_flow, BE_bern_manometer, BE_bern_pressure"
+2024 Dec,B1,1,5,0.0,0.194,B1_momentum
+2024 Dec,B1,2,5,1.0,0.378,"B1_momentum, B1_DA"
+2024 Dec,B1,3,5,1.0,0.6,"B1_momentum, B1_DA, B1_continuity"
+2024 Dec,ST,1,3,0.5555555555555556,0.3308055555555555,ST_gate
+2024 Dec,ST,2,3,1.0,0.6622222222222222,"ST_gate, ST_manometer"
+2024 Dec,ST,3,3,1.0,1.0,"ST_gate, ST_manometer, ST_pressure_depth"
+2024 Dec,BE,1,6,0.0,0.16525,BE_bern_manometer
+2024 Dec,BE,2,6,1.0,0.31775,"BE_bern_manometer, BE_bern_flow"
+2024 Dec,BE,3,6,1.0,0.49725,"BE_bern_manometer, BE_bern_flow, BE_bern_pressure"
+2025 Dec,B1,1,5,1.0,0.20175,B1_momentum
+2025 Dec,B1,2,5,1.0,0.40875,"B1_momentum, B1_DA"
+2025 Dec,B1,3,5,1.0,0.6115,"B1_momentum, B1_DA, B1_continuity"
+2025 Dec,ST,1,3,0.5,0.331,ST_gate
+2025 Dec,ST,2,3,1.0,0.662125,"ST_gate, ST_manometer"
+2025 Dec,ST,3,3,1.0,1.0,"ST_gate, ST_manometer, ST_pressure_depth"
+2025 Dec,BE,1,6,0.0,0.1635,BE_bern_flow
+2025 Dec,BE,2,6,0.0,0.33975,"BE_bern_flow, BE_bern_manometer"
+2025 Dec,BE,3,6,1.0,0.506,"BE_bern_flow, BE_bern_manometer, BE_bern_pressure"
