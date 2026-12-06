@@ -1,8 +1,8 @@
 rule,hits,of,chance
-Statics question contains a manometer AND a gate problem,5,5,
-Manometer problem comes before the gate problem,5,5,0.03125
-Block 1 question has a momentum or dimensional-analysis calculation,6,6,
-Block 1 question has a momentum CV force problem,4,6,
-Block 1 question has a dimensional-analysis problem,3,6,
-Bernoulli question has a pipe/tank/nozzle Bernoulli calculation,5,5,
-Pitot-static / duct lab explanation asked,3,5,
+Statics question contains a manometer AND a gate problem,5,6,
+Manometer problem comes before the gate problem (papers with both),5,5,0.03125
+Block 1 question has a momentum or dimensional-analysis calculation,7,7,
+Block 1 question has a momentum CV force problem,5,7,
+Block 1 question has a dimensional-analysis problem,3,7,
+Bernoulli question has a pipe/tank/nozzle Bernoulli calculation,6,6,
+Pitot-static / duct lab explanation asked,3,6,

@@ -33,3 +33,7 @@ problem,paper,year,session,question,block,calc_marks,lead_part,parts,scenario,fm
 2025 Dec|Q2|2.7,2025 Dec,2025,main,Q2,ST,4.0,4.0,2.7,pressure at A: oil/water/air,mcq_calc,ST_manometer
 2025 Dec|Q2|2.8,2025 Dec,2025,main,Q2,ST,4.0,4.0,2.8,force on vertical gate,mcq_calc,ST_gate
 2025 Dec|Q2|2.9,2025 Dec,2025,main,Q2,BE,20.0,6.0,"2.9.i, 2.9.ii, 2.9.iii, 2.9.iv","nozzle V1, V2; gauge + abs p1 with assumptions; nozzle flange force; manometer -> jet velocity",written,BE_bern_pressure
+2026 Mock|Q1|1.6,2026 Mock,2026,mock,Q1,B1,10.0,10.0,1.6,"45 deg elbow, weight, resultant force",mcq_calc,B1_momentum
+2026 Mock|Q2|2.3,2026 Mock,2026,mock,Q2,ST,6.0,6.0,2.3,vertical gate CoP + force per metre,mcq_calc,ST_gate
+2026 Mock|Q2|B,2026 Mock,2026,mock,Q2,ST,10.0,10.0,B,hinged gate: depth h for CoP 0.8 m above bottom,written,ST_gate
+2026 Mock|Q3|Q3,2026 Mock,2026,mock,Q3,BE,20.0,8.0,"i, ii, iii","nozzle V1, V2 (=2025 Q2.9); gauge p1 with assumptions (=2025 Q2.9); nozzle flange force (=2025 Q2.9)",written,BE_bern_pressure

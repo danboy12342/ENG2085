@@ -1,0 +1,103 @@
+new_slot,new_marks,paper,part,marks,topic,scenario
+Q1.1-1.10,1,2023 Dec,Q1 a,2,Fluid-property & definition concepts,intensive vs extensive
+Q1.1-1.10,1,2024 Dec,Q1 a,1,Fluid-property & definition concepts,compressible vs incompressible
+Q1.1-1.10,1,2024 Dec,Q1 b.i,2,Fluid-property & definition concepts,Newtonian + examples
+Q1.1-1.10,1,2024 Dec,Q1 b.ii,2,Fluid-property & definition concepts,non-Newtonian + examples
+Q1.1-1.10,1,2024 Dec,Q1 c.i,2,"Dimensionless numbers (Re, Eu, Kn...) concepts",Re definition
+Q1.1-1.10,1,2024 Dec,Q1 c.ii,2,"Dimensionless numbers (Re, Eu, Kn...) concepts",Re laminar/turbulent
+Q1.1-1.10,1,2024 Dec,Q1 c.iii,1,"Dimensionless numbers (Re, Eu, Kn...) concepts",Re when V doubles
+Q1.1-1.10,1,2024 Dec,Q1 d,2,Buckingham Pi,repeating vs non-repeating
+Q1.1-1.10,1,2024 Resit,Q1 c.i,2,"Dimensionless numbers (Re, Eu, Kn...) concepts",Euler number definition
+Q1.1-1.10,1,2024 Resit,Q1 c.ii,2,"Dimensionless numbers (Re, Eu, Kn...) concepts",Euler number significance
+Q1.1-1.10,1,2025 Dec,Q1 1.1,2,Fluid-property & definition concepts,no-slip condition
+Q1.1-1.10,1,2025 Dec,Q1 1.2,2,Fluid-property & definition concepts,Newtonian fluid
+Q1.1-1.10,1,2025 Dec,Q1 1.3,2,"Dimensionless numbers (Re, Eu, Kn...) concepts",Knudsen number
+Q1.1-1.10,1,2025 Dec,Q1 1.4,2,Conservation of mass (CV),continuity for steady CV
+Q1.1-1.10,1,2025 Dec,Q1 1.5,2,Fluid-property & definition concepts,specific gravity
+Q2.1-2.4,1,2022 Dec,Q2 b.i,2,Gate: moment about hinge / opening condition,gate FBD
+Q2.1-2.4,1,2024 Dec,Q2 a.iii,2,Manometer / multi-fluid pressure,effect of taller manometer
+Q2.1-2.4,1,2025 Dec,Q2 2.1,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",Pascal's law
+Q2.1-2.4,1,2025 Dec,Q2 2.2,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",false statement: pressure distribution
+Q2.1-2.4,1,2025 Dec,Q2 2.3,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",CoP below centroid
+Q2.5,3,2020 Dec,Q2 b.i,3,Gate: resultant force and/or CoP,butterfly valve under 9g
+Q2.5,3,2020 Dec,Q2 b.ii,3,Gate: moment about hinge / opening condition,torque to keep valve shut
+Q2.5,3,2022 Dec,Q2 b.ii,3,Gate: resultant force and/or CoP,glycerine force + CoP
+Q2.5,3,2022 Dec,Q2 b.iii,3,Gate: resultant force and/or CoP,water force + CoP in h
+Q2.5,3,2024 Dec,Q2 a.ii,3,Manometer / multi-fluid pressure,pressure drop number
+Q2.5,3,2024 Dec,Q2 b.i,3,Gate: resultant force and/or CoP,CoP on hinged gate
+Q2.5,3,2024 Dec,Q2 b.ii,3,Gate: resultant force and/or CoP,force on gate
+Q2.6,3,2020 Dec,Q2 b.i,3,Gate: resultant force and/or CoP,butterfly valve under 9g
+Q2.6,3,2020 Dec,Q2 b.ii,3,Gate: moment about hinge / opening condition,torque to keep valve shut
+Q2.6,3,2022 Dec,Q2 b.ii,3,Gate: resultant force and/or CoP,glycerine force + CoP
+Q2.6,3,2022 Dec,Q2 b.iii,3,Gate: resultant force and/or CoP,water force + CoP in h
+Q2.6,3,2024 Dec,Q2 a.ii,3,Manometer / multi-fluid pressure,pressure drop number
+Q2.6,3,2024 Dec,Q2 b.i,3,Gate: resultant force and/or CoP,CoP on hinged gate
+Q2.6,3,2024 Dec,Q2 b.ii,3,Gate: resultant force and/or CoP,force on gate
+Q2.7(a),2,2022 Dec,Q2 b.i,2,Gate: moment about hinge / opening condition,gate FBD
+Q2.7(a),2,2023 Dec,Q2 b.i,2,Gate: resultant force and/or CoP,CoP in terms of h
+Q2.7(a),2,2023 Dec,Q2 b.ii,2,Gate: resultant force and/or CoP,force in terms of h
+Q2.7(a),2,2024 Dec,Q2 a.iii,2,Manometer / multi-fluid pressure,effect of taller manometer
+Q2.7(a),2,2025 Dec,Q2 2.1,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",Pascal's law
+Q2.7(a),2,2025 Dec,Q2 2.2,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",false statement: pressure distribution
+Q2.7(a),2,2025 Dec,Q2 2.3,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",CoP below centroid
+Q2.7(a),2,2018 (slides),Q3 a,3,Pressure vs depth / atmosphere,"ear pop, 46 m lift"
+Q2.7(b),2,2022 Dec,Q2 b.i,2,Gate: moment about hinge / opening condition,gate FBD
+Q2.7(b),2,2023 Dec,Q2 b.i,2,Gate: resultant force and/or CoP,CoP in terms of h
+Q2.7(b),2,2023 Dec,Q2 b.ii,2,Gate: resultant force and/or CoP,force in terms of h
+Q2.7(b),2,2024 Dec,Q2 a.iii,2,Manometer / multi-fluid pressure,effect of taller manometer
+Q2.7(b),2,2025 Dec,Q2 2.1,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",Pascal's law
+Q2.7(b),2,2025 Dec,Q2 2.2,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",false statement: pressure distribution
+Q2.7(b),2,2025 Dec,Q2 2.3,2,"Statics concepts (Pascal, depth, CoP, gauge/abs)",CoP below centroid
+Q2.7(b),2,2018 (slides),Q3 a,3,Pressure vs depth / atmosphere,"ear pop, 46 m lift"
+Q2.8,5,2024 Dec,Q2 a.i,5,Manometer / multi-fluid pressure,differential manometer expression
+Q2.8,5,2018 (slides),Q3 b,6,Manometer / multi-fluid pressure,"two pipes, SG 2.6 gauge fluid"
+Q3 A(i),6,2020 Dec,Q3 b.i,6,Bernoulli: pressure / head at a point,heart pressure via Bernoulli
+Q3 A(i),6,2023 Dec,Q3 a,6,Cavitation / vapour pressure,tank height for throat cavitation
+Q3 A(i),6,2025 Dec,Q2 2.9.ii,6,Bernoulli: pressure / head at a point,gauge + abs p1 with assumptions
+Q3 A(i),6,2018 (slides),Q4 c,8,Bernoulli: flow rate / height in pipe-tank system,max Q before tube A overflows
+Q3 A(i),6,2019 (slides),Q4 c,8,Bernoulli + manometer / Venturi,variable pipe manometer H
+Q3 A(ii),2,2020 Dec,Q3 a.i,2,Continuity (velocities / flow rate),blood flow total Q
+Q3 A(ii),2,2022 Dec,Q3 a.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(ii),2,2022 Dec,Q3 a.ii,2,Pitot-static / C-D duct lab,total vs static at inlet/throat
+Q3 A(ii),2,2022 Dec,Q3 b.i,2,Siphon / friction head loss,siphon V2 expression
+Q3 A(ii),2,2023 Dec,Q3 b.i,2,Continuity (velocities / flow rate),velocity ratio
+Q3 A(ii),2,2023 Dec,Q3 c.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(ii),2,2023 Dec,Q3 c.ii,2,Pitot-static / C-D duct lab,velocity coefficient max
+Q3 A(ii),2,2024 Dec,Q3 b.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(ii),2,2024 Dec,Q3 b.ii,2,Pitot-static / C-D duct lab,stagnation point
+Q3 A(ii),2,2024 Dec,Q3 b.iii,2,Pitot-static / C-D duct lab,duct flow & lowest static p
+Q3 A(ii),2,2025 Dec,Q2 2.4,2,"Flow characteristics concepts (steady, inviscid, Re)",flow descriptor: 2D non-uniform unsteady
+Q3 A(ii),2,2025 Dec,Q2 2.5,2,"Flow characteristics concepts (steady, inviscid, Re)",Re = 1e5 conclusion
+Q3 A(ii),2,2025 Dec,Q2 2.6,2,"Flow characteristics concepts (steady, inviscid, Re)",false statement: inviscid flow
+Q3 A(iii),2,2020 Dec,Q3 a.i,2,Continuity (velocities / flow rate),blood flow total Q
+Q3 A(iii),2,2022 Dec,Q3 a.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(iii),2,2022 Dec,Q3 a.ii,2,Pitot-static / C-D duct lab,total vs static at inlet/throat
+Q3 A(iii),2,2022 Dec,Q3 b.i,2,Siphon / friction head loss,siphon V2 expression
+Q3 A(iii),2,2023 Dec,Q3 b.i,2,Continuity (velocities / flow rate),velocity ratio
+Q3 A(iii),2,2023 Dec,Q3 c.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(iii),2,2023 Dec,Q3 c.ii,2,Pitot-static / C-D duct lab,velocity coefficient max
+Q3 A(iii),2,2024 Dec,Q3 b.i,2,Pitot-static / C-D duct lab,Pitot-static velocity
+Q3 A(iii),2,2024 Dec,Q3 b.ii,2,Pitot-static / C-D duct lab,stagnation point
+Q3 A(iii),2,2024 Dec,Q3 b.iii,2,Pitot-static / C-D duct lab,duct flow & lowest static p
+Q3 A(iii),2,2025 Dec,Q2 2.4,2,"Flow characteristics concepts (steady, inviscid, Re)",flow descriptor: 2D non-uniform unsteady
+Q3 A(iii),2,2025 Dec,Q2 2.5,2,"Flow characteristics concepts (steady, inviscid, Re)",Re = 1e5 conclusion
+Q3 A(iii),2,2025 Dec,Q2 2.6,2,"Flow characteristics concepts (steady, inviscid, Re)",false statement: inviscid flow
+Q3 B(i),4,2023 Dec,Q3 b.ii,4,Bernoulli + manometer / Venturi,pressure difference from manometers
+Q3 B(i),4,2023 Dec,Q3 b.iii,4,Bernoulli + manometer / Venturi,flow rate
+Q3 B(i),4,2024 Dec,Q3 c.ii,4,Bernoulli: flow rate / height in pipe-tank system,flow rate
+Q3 B(i),4,2025 Dec,Q2 2.9.i,4,Continuity (velocities / flow rate),"nozzle V1, V2"
+Q3 B(i),4,2017 (slides),Q4 c,6,Bernoulli: flow rate / height in pipe-tank system,"vertical variable-area pipe, gauges"
+Q3 B(ii),3,2020 Dec,Q3 a.ii,3,Continuity (velocities / flow rate),aorta velocity
+Q3 B(ii),3,2020 Dec,Q3 a.iii,3,Continuity (velocities / flow rate),carotid area
+Q3 B(ii),3,2022 Dec,Q3 b.ii,3,Siphon / friction head loss,siphon flow rate
+Q3 B(ii),3,2022 Dec,Q3 c.i,3,Bernoulli: pressure / head at a point,fire hose inlet pressure
+Q3 B(ii),3,2022 Dec,Q3 c.ii,3,Nozzle flange force (momentum + Bernoulli),fire hose flange bolt force
+Q3 B(ii),3,2024 Dec,Q3 c.i,3,Bernoulli: flow rate / height in pipe-tank system,pressurised tank: rise height
+Q3 B(ii),3,2024 Dec,Q3 c.iii,3,Bernoulli: pressure / head at a point,static pressure in horizontal pipe
+Q3 B(iii),3,2020 Dec,Q3 a.ii,3,Continuity (velocities / flow rate),aorta velocity
+Q3 B(iii),3,2020 Dec,Q3 a.iii,3,Continuity (velocities / flow rate),carotid area
+Q3 B(iii),3,2022 Dec,Q3 b.ii,3,Siphon / friction head loss,siphon flow rate
+Q3 B(iii),3,2022 Dec,Q3 c.i,3,Bernoulli: pressure / head at a point,fire hose inlet pressure
+Q3 B(iii),3,2022 Dec,Q3 c.ii,3,Nozzle flange force (momentum + Bernoulli),fire hose flange bolt force
+Q3 B(iii),3,2024 Dec,Q3 c.i,3,Bernoulli: flow rate / height in pipe-tank system,pressurised tank: rise height
+Q3 B(iii),3,2024 Dec,Q3 c.iii,3,Bernoulli: pressure / head at a point,static pressure in horizontal pipe

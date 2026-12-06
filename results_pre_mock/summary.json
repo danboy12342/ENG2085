@@ -1,0 +1,8 @@
+{
+  "backtest_top1_mean": 0.3175925925925926,
+  "backtest_top2_mean": 0.8020833333333334,
+  "backtest_top3_mean": 0.9166666666666666,
+  "baseline_top1_mean": 0.23104207175925925,
+  "baseline_top2_mean": 0.46092766203703706,
+  "baseline_top3_mean": 0.7016427083333334
+}

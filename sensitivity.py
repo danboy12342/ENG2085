@@ -7,9 +7,9 @@ with contextlib.redirect_stdout(io.StringIO()):
 base_size_fit = A.size_fit
 rows = []
 for hl, ee, bw in itertools.product([1.0, 2.0, 4.0, 100.0], [0.0, 0.5, 1.0], [0.4, 0.6, 0.9]):
-    A.recency_weight = (lambda year, ref=2025, half_life=hl: 0.5 ** ((ref - year) / half_life))
+    A.recency_weight = (lambda year, ref=2026, half_life=hl: 0.5 ** ((ref - year) / half_life))
     A.size_fit = (lambda f, m, p, bw=bw: base_size_fit(f, m, p, bw))
-    fr = A.family_recurrence(A.prob, A.PAPERS_FOR_BLOCK, 2025)
+    fr = A.family_recurrence(A.prob, A.PAPERS_FOR_BLOCK, 2026)
     sc = A.slot_scores(A.prob, fr, emph_exp=ee)
     m = A.most_likely_paper(sc)
     rows.append(dict(half_life=hl, emph_exp=ee, bandwidth=bw, **dict(zip(m.slot, m.family))))

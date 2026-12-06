@@ -1,9 +1,9 @@
 slot,family,label,slot_prob,pair_prob
-Q1.11,B1_momentum,Momentum CV force (tap/nozzle/elbow/bend/tee),0.489,0.607
-Q1.12,B1_DA,Dimensional analysis (Buckingham Pi + similitude),0.379,0.607
-Q2.5,ST_manometer,Manometer / multi-fluid pressure,0.477,0.726
-Q2.6,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.437,0.726
-Q2.7 (2/2/1),ST_manometer,Manometer / multi-fluid pressure,0.42,0.897
-Q2.8,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.553,0.897
-Q3 A (6/2/2),BE_bern_manometer,Venturi / contraction with manometer,0.282,0.199
-Q3 B (4/3/3),BE_bern_flow,Tank/pipe system: flow rate or height,0.279,0.199
+Q1.11,B1_momentum,Momentum CV force (tap/nozzle/elbow/bend/tee),0.504,0.574
+Q1.12,B1_DA,Dimensional analysis (Buckingham Pi + similitude),0.35,0.574
+Q2.5,ST_manometer,Manometer / multi-fluid pressure,0.435,0.692
+Q2.6,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.465,0.692
+Q2.7 (2/2/1),ST_manometer,Manometer / multi-fluid pressure,0.379,0.88
+Q2.8,ST_gate,"Submerged gate (force, CoP, hinge moment)",0.589,0.88
+Q3 A (6/2/2),BE_bern_pressure,Nozzle/pipe: velocities -> pressure (+flange force),0.26,0.145
+Q3 B (4/3/3),BE_bern_manometer,Venturi / contraction with manometer,0.266,0.145

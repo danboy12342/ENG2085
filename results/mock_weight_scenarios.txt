@@ -1,0 +1,76 @@
+
+--- mock weight 0.5
+Q1.11          B1_momentum 50% | B1_DA 35% | B1_continuity 6%
+Q1.12          B1_momentum 50% | B1_DA 35% | B1_continuity 6%
+Q2.5           ST_gate 46% | ST_manometer 44% | ST_pressure_depth 10%
+Q2.6           ST_gate 46% | ST_manometer 44% | ST_pressure_depth 10%
+Q2.7 (2/2/1)   ST_gate 59% | ST_manometer 38% | ST_pressure_depth 3%
+Q2.8           ST_gate 59% | ST_manometer 38% | ST_pressure_depth 3%
+Q3 A (6/2/2)   BE_bern_pressure 26% | BE_bern_manometer 25% | BE_bern_flow 23%
+Q3 B (4/3/3)   BE_bern_manometer 27% | BE_bern_flow 25% | BE_bern_pressure 19%
+        slot            family  pair_prob
+       Q1.11       B1_momentum      0.574
+       Q1.12             B1_DA      0.574
+        Q2.5      ST_manometer      0.692
+        Q2.6           ST_gate      0.692
+Q2.7 (2/2/1)      ST_manometer      0.880
+        Q2.8           ST_gate      0.880
+Q3 A (6/2/2)  BE_bern_pressure      0.145
+Q3 B (4/3/3) BE_bern_manometer      0.145
+
+--- mock weight 1.0
+Q1.11          B1_momentum 54% | B1_DA 33% | B1_continuity 5%
+Q1.12          B1_momentum 54% | B1_DA 33% | B1_continuity 5%
+Q2.5           ST_gate 50% | ST_manometer 41% | ST_pressure_depth 9%
+Q2.6           ST_gate 50% | ST_manometer 41% | ST_pressure_depth 9%
+Q2.7 (2/2/1)   ST_gate 62% | ST_manometer 35% | ST_pressure_depth 3%
+Q2.8           ST_gate 62% | ST_manometer 35% | ST_pressure_depth 3%
+Q3 A (6/2/2)   BE_bern_pressure 30% | BE_bern_manometer 23% | BE_bern_flow 22%
+Q3 B (4/3/3)   BE_bern_manometer 26% | BE_bern_flow 24% | BE_bern_pressure 21%
+        slot            family  pair_prob
+       Q1.11       B1_momentum      0.588
+       Q1.12             B1_DA      0.588
+        Q2.5      ST_manometer      0.705
+        Q2.6           ST_gate      0.705
+Q2.7 (2/2/1)      ST_manometer      0.885
+        Q2.8           ST_gate      0.885
+Q3 A (6/2/2)  BE_bern_pressure      0.159
+Q3 B (4/3/3) BE_bern_manometer      0.159
+
+--- mock weight 2.0
+Q1.11          B1_momentum 60% | B1_DA 29% | B1_continuity 5%
+Q1.12          B1_momentum 60% | B1_DA 29% | B1_continuity 5%
+Q2.5           ST_gate 56% | ST_manometer 36% | ST_pressure_depth 8%
+Q2.6           ST_gate 56% | ST_manometer 36% | ST_pressure_depth 8%
+Q2.7 (2/2/1)   ST_gate 67% | ST_manometer 30% | ST_pressure_depth 2%
+Q2.8           ST_gate 67% | ST_manometer 30% | ST_pressure_depth 2%
+Q3 A (6/2/2)   BE_bern_pressure 36% | BE_bern_manometer 21% | BE_bern_flow 20%
+Q3 B (4/3/3)   BE_bern_pressure 27% | BE_bern_manometer 24% | BE_bern_flow 23%
+        slot            family  pair_prob
+       Q1.11       B1_momentum      0.610
+       Q1.12             B1_DA      0.610
+        Q2.5      ST_manometer      0.725
+        Q2.6           ST_gate      0.725
+Q2.7 (2/2/1)      ST_manometer      0.893
+        Q2.8           ST_gate      0.893
+Q3 A (6/2/2)  BE_bern_pressure      0.182
+Q3 B (4/3/3) BE_bern_manometer      0.182
+
+--- mock weight 3.0
+Q1.11          B1_momentum 64% | B1_DA 25% | B1_continuity 4%
+Q1.12          B1_momentum 64% | B1_DA 25% | B1_continuity 4%
+Q2.5           ST_gate 60% | ST_manometer 33% | ST_pressure_depth 7%
+Q2.6           ST_gate 60% | ST_manometer 33% | ST_pressure_depth 7%
+Q2.7 (2/2/1)   ST_gate 71% | ST_manometer 27% | ST_pressure_depth 2%
+Q2.8           ST_gate 71% | ST_manometer 27% | ST_pressure_depth 2%
+Q3 A (6/2/2)   BE_bern_pressure 41% | BE_bern_manometer 20% | BE_bern_flow 18%
+Q3 B (4/3/3)   BE_bern_pressure 31% | BE_bern_manometer 23% | BE_bern_flow 21%
+        slot            family  pair_prob
+       Q1.11       B1_momentum      0.624
+       Q1.12             B1_DA      0.624
+        Q2.5      ST_manometer      0.738
+        Q2.6           ST_gate      0.738
+Q2.7 (2/2/1)      ST_manometer      0.898
+        Q2.8           ST_gate      0.898
+Q3 A (6/2/2)  BE_bern_pressure      0.200
+Q3 B (4/3/3) BE_bern_manometer      0.200

@@ -1,0 +1,15 @@
+family,block,label,hits,papers,p_appear,p_lo,p_hi,teaching,sizes,emphasis
+B1_momentum,B1,Momentum CV force (tap/nozzle/elbow/bend/tee),4,6,0.6539868906948323,0.38958429967038405,0.8878013123854591,9,"[np.float64(8.0), np.float64(18.0), np.float64(10.0), np.float64(10.0)]",1.647058823529412
+B1_DA,B1,Dimensional analysis (Buckingham Pi + similitude),3,6,0.4109503039415024,0.16007758735177255,0.6795832240231272,10,"[np.float64(10.0), np.float64(10.0), np.float64(6.0), np.float64(6.0), np.float64(8.0)]",1.811764705882353
+B1_continuity,B1,Continuity only (tank/syringe/jet engine),0,6,0.18367012271433145,0.02342681661795814,0.4043309683315266,5,[],0.9882352941176471
+B1_viscosity,B1,Viscosity / shear stress between plates,0,6,0.18367012271433145,0.02342681661795814,0.4043309683315266,1,[],0.32941176470588235
+B1_dims,B1,Dimensions / homogeneity check,0,6,0.18367012271433145,0.02342681661795814,0.4043309683315266,5,[],0.9882352941176471
+ST_manometer,ST,Manometer / multi-fluid pressure,5,5,0.7889153928467832,0.5400537076029359,0.9722030659917715,6,"[np.float64(4.5), np.float64(4.0), np.float64(8.0), np.float64(8.0), np.float64(8.0), np.float64(4.0)]",1.1529411764705884
+ST_gate,ST,"Submerged gate (force, CoP, hinge moment)",5,5,0.7889153928467832,0.5400537076029359,0.9722030659917715,11,"[np.float64(7.5), np.float64(6.0), np.float64(10.0), np.float64(12.0), np.float64(10.0), np.float64(4.0)]",1.9764705882352942
+ST_pressure_depth,ST,Pressure vs depth / atmosphere,0,5,0.21108460715321672,0.0277969340082285,0.45994629239706414,4,[np.float64(2.2)],0.823529411764706
+BE_bern_pressure,BE,Nozzle/pipe: velocities -> pressure (+flange force),3,5,0.5341137321480369,0.24868856715794188,0.8114667966952719,1,"[np.float64(6.0), np.float64(6.0), np.float64(20.0)]",0.32941176470588235
+BE_bern_flow,BE,Tank/pipe system: flow rate or height,1,5,0.36034396427535476,0.10873262275663655,0.6448119589705038,11,"[np.float64(4.5), np.float64(6.0), np.float64(5.2), np.float64(10.0)]",1.9764705882352942
+BE_bern_manometer,BE,Venturi / contraction with manometer,1,5,0.3166269107298251,0.08073826267044351,0.5954252312107028,7,"[np.float64(6.0), np.float64(10.0)]",1.3176470588235294
+BE_siphon_loss,BE,Siphon (with friction head loss),1,5,0.2857142857142857,0.06293951094226499,0.5583527225109011,1,[np.float64(10.0)],0.32941176470588235
+BE_cavitation,BE,Cavitation at a throat,1,5,0.3166269107298251,0.08073826267044351,0.5954252312107028,0,[np.float64(6.0)],0.16470588235294117
+BE_continuity,BE,Continuity only (branching flow),1,5,0.24839944643375123,0.04388400555641595,0.5108922113413046,0,[np.float64(8.0)],0.16470588235294117

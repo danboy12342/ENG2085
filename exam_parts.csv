@@ -94,6 +94,19 @@ paper,year,session,paper_total,question,part,topic,block,topic_label,kind,marks,
 2025 Dec,2025,main,60,Q2,2.9.ii,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,6,6.0,written,gauge + abs p1 with assumptions
 2025 Dec,2025,main,60,Q2,2.9.iii,BE_flange,BE,Nozzle flange force (momentum + Bernoulli),calc,5,5.0,written,nozzle flange force
 2025 Dec,2025,main,60,Q2,2.9.iv,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,calc,5,5.0,written,manometer -> jet velocity
+2026 Mock,2026,mock,30,Q1,1.1,B1_concepts,B1,Fluid-property & definition concepts,concept,1,2.0,mcq,specific weight
+2026 Mock,2026,mock,30,Q1,1.2,B1_concepts,B1,Fluid-property & definition concepts,concept,1,2.0,mcq,no-slip condition
+2026 Mock,2026,mock,30,Q1,1.3,B1_concepts,B1,Fluid-property & definition concepts,concept,1,2.0,mcq,uniform flow definition
+2026 Mock,2026,mock,30,Q1,1.4,B1_continuity,B1,Conservation of mass (CV),concept,1,2.0,mcq,continuity A1V1 = A2V2
+2026 Mock,2026,mock,30,Q1,1.5,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,1,2.0,mcq,Reynolds number ratio
+2026 Mock,2026,mock,30,Q1,1.6,B1_momentum,B1,Linear momentum CV force,calc,5,10.0,mcq_calc,"45 deg elbow, weight, resultant force"
+2026 Mock,2026,mock,30,Q2,2.1,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,1,2.0,mcq,false statement: pressure distribution (=2025 Q2.2)
+2026 Mock,2026,mock,30,Q2,2.2,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,1,2.0,mcq,false statement: inviscid flow (=2025 Q2.6)
+2026 Mock,2026,mock,30,Q2,2.3,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,3,6.0,mcq_calc,vertical gate CoP + force per metre
+2026 Mock,2026,mock,30,Q2,B,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,5,10.0,written,hinged gate: depth h for CoP 0.8 m above bottom
+2026 Mock,2026,mock,30,Q3,i,BE_continuity,BE,Continuity (velocities / flow rate),calc,2,4.0,written,"nozzle V1, V2 (=2025 Q2.9)"
+2026 Mock,2026,mock,30,Q3,ii,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,4,8.0,written,gauge p1 with assumptions (=2025 Q2.9)
+2026 Mock,2026,mock,30,Q3,iii,BE_flange,BE,Nozzle flange force (momentum + Bernoulli),calc,4,8.0,written,nozzle flange force (=2025 Q2.9)
 2017 (slides),2017,slides,80,Q3,c,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,10,7.5,written,"gate held by cable, hinged A"
 2017 (slides),2017,slides,80,Q4,c,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,6,4.5,written,"vertical variable-area pipe, gauges"
 2018 (slides),2018,slides,80,Q3,a,ST_pressure_depth,ST,Pressure vs depth / atmosphere,calc,3,2.25,written,"ear pop, 46 m lift"

@@ -50,13 +50,17 @@ TOPIC_ORDER = [t for b in ["B1", "ST", "BE"] for t in sorted({k for k, v in BLOC
 
 # ---------------------------------------------------------------- papers used
 # Full papers (all three areas examined). The 2024 resit only has Q1 available.
-FULL = ["2020 Dec", "2022 Dec", "2023 Dec", "2024 Dec", "2025 Dec"]
+FULL = ["2020 Dec", "2022 Dec", "2023 Dec", "2024 Dec", "2025 Dec", "2026 Mock"]
+MOCK_WEIGHT = 0.5   # the mock has half the slots, so its absences count half
 PAPERS_FOR_BLOCK = {"B1": FULL + ["2024 Resit"], "ST": FULL, "BE": FULL}
 YEAR = ex.drop_duplicates("paper").set_index("paper").year.to_dict()
 
-def recency_weight(year, ref=2025, half_life=2.0):
+def recency_weight(year, ref=2026, half_life=2.0):
     """Exponential recency weight: a paper `half_life` years older counts half."""
     return 0.5 ** ((ref - year) / half_life)
+
+def paper_weight(p, ref):
+    return recency_weight(YEAR[p], ref) * (MOCK_WEIGHT if "Mock" in p else 1.0)
 
 # ======================================================== 1. topic recurrence
 def recurrence(ex_df, papers_for_block, ref_year, prior=(1.0, 1.0)):
@@ -68,7 +72,7 @@ def recurrence(ex_df, papers_for_block, ref_year, prior=(1.0, 1.0)):
         if not papers:
             continue
         hits = [(p, int(((ex_df.paper == p) & (ex_df.topic == t)).any())) for p in papers]
-        w = np.array([recency_weight(YEAR[p], ref_year) for p, _ in hits])
+        w = np.array([paper_weight(p, ref_year) for p, _ in hits])
         k = np.array([h for _, h in hits])
         a, bb = prior[0] + (w * k).sum(), prior[1] + (w * (1 - k)).sum()
         mean = a / (a + bb)
@@ -79,7 +83,7 @@ def recurrence(ex_df, papers_for_block, ref_year, prior=(1.0, 1.0)):
                          mean_marks_when_present=marks.mean() if len(marks) else 0.0))
     return pd.DataFrame(rows)
 
-rec = recurrence(ex, PAPERS_FOR_BLOCK, 2025)
+rec = recurrence(ex, PAPERS_FOR_BLOCK, 2026)
 
 # ======================================================== 2. teaching emphasis
 emph = te.groupby("topic").size().reindex(TOPIC_ORDER, fill_value=0)
@@ -97,6 +101,8 @@ def problem_id(r):
     p = str(r.part)
     if r.paper == "2025 Dec":
         p = "1.6" if p.startswith("1.6") else ("2.9" if p.startswith("2.9") else p)
+    elif r.paper == "2026 Mock":
+        p = "Q3" if r.question == "Q3" else p
     else:
         p = p.split(".")[0]
     return f"{r.paper}|{r.question}|{p}"
@@ -147,7 +153,7 @@ def family_recurrence(prob_df, papers_for_block, ref_year):
         if not papers:
             continue
         k = np.array([int(((prob_df.paper == p) & (prob_df.family == f)).any()) for p in papers])
-        w = np.array([recency_weight(YEAR[p], ref_year) for p in papers])
+        w = np.array([paper_weight(p, ref_year) for p in papers])
         a, bb = 1 + (w * k).sum(), 1 + (w * (1 - k)).sum()
         lo, hi = __import__("scipy").stats.beta.ppf([0.1, 0.9], a, bb)
         sizes = prob_df[(prob_df.family == f)].calc_marks.values
@@ -158,7 +164,7 @@ def family_recurrence(prob_df, papers_for_block, ref_year):
     d["emphasis"] = (d.teaching + 1) / (d.teaching.mean() + 1)
     return d
 
-frec = family_recurrence(prob, PAPERS_FOR_BLOCK, 2025)
+frec = family_recurrence(prob, PAPERS_FOR_BLOCK, 2026)
 frec.to_csv(os.path.join(RES, "family_recurrence.csv"), index=False)
 
 # ======================================================== 4. slot model
@@ -234,10 +240,11 @@ def regularities():
     for p in FULL:
         d = st[st.paper == p].sort_values("problem")
         fams = [f for f in d.family if f in ("ST_manometer", "ST_gate")]
-        order.append(fams[0] == "ST_manometer")
+        if {"ST_manometer", "ST_gate"} <= set(fams):
+            order.append(fams[0] == "ST_manometer")
     rows.append(dict(rule="Statics question contains a manometer AND a gate problem", hits=len(both), of=len(FULL),
                      chance=None))
-    rows.append(dict(rule="Manometer problem comes before the gate problem", hits=int(sum(order)), of=len(order),
+    rows.append(dict(rule="Manometer problem comes before the gate problem (papers with both)", hits=int(sum(order)), of=len(order),
                      chance=0.5 ** len(order)))
     b1 = prob[(prob.block == "B1")]
     b1p = FULL + ["2024 Resit"]
@@ -290,7 +297,7 @@ def backtest():
     Metric: share of the held-out paper's calculation marks whose family was in the
     forecast's top-k families for that question area; baseline = random k families."""
     rows = []
-    for target in ["2022 Dec", "2023 Dec", "2024 Dec", "2025 Dec"]:
+    for target in ["2022 Dec", "2023 Dec", "2024 Dec", "2025 Dec", "2026 Mock"]:
         ty = YEAR[target]
         train = prob[(prob.year < ty)]
         pfb = {b: [p for p in v if YEAR[p] < ty] + [p for p in prob.paper.unique() if "slides" in p]
@@ -322,7 +329,7 @@ def short(t):
 
 # Fig 1 - heatmap: share of each question's marks by topic, per paper
 papers = ["2017 (slides)", "2018 (slides)", "2019 (slides)", "2020 Dec", "2022 Dec", "2023 Dec",
-          "2024 Dec", "2024 Resit", "2025 Dec"]
+          "2024 Dec", "2024 Resit", "2025 Dec", "2026 Mock"]
 mat = (ex.groupby(["topic", "paper"]).marks_per60.sum().unstack().reindex(index=TOPIC_ORDER, columns=papers).fillna(0))
 fig, ax = plt.subplots(figsize=(9.5, 8.6))
 im = ax.imshow(mat.values, cmap=SEQ, aspect="auto", vmin=0, vmax=14)
