@@ -1,0 +1,103 @@
+paper,year,session,paper_total,question,part,topic,block,topic_label,kind,marks,marks_per60,format,scenario
+2020 Dec,2020,main,60,Q1,a,B1_buckingham,B1,Buckingham Pi,calc,10,10.0,written,centrifugal pump power
+2020 Dec,2020,main,60,Q1,b,B1_similitude,B1,Similitude / model scaling,calc,10,10.0,written,pump model -> gasoline pump
+2020 Dec,2020,main,60,Q2,a.i,ST_manometer,ST,Manometer / multi-fluid pressure,calc,4,4.0,written,rocket tank mercury manometer
+2020 Dec,2020,main,60,Q2,a.ii,ST_manometer,ST,Manometer / multi-fluid pressure,concept,3,3.0,written,will mercury flow into tank
+2020 Dec,2020,main,60,Q2,b.i,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,3,3.0,written,butterfly valve under 9g
+2020 Dec,2020,main,60,Q2,b.ii,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,3,3.0,written,torque to keep valve shut
+2020 Dec,2020,main,60,Q2,b.iii,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,3,3.0,written,effect of atmospheric pressure
+2020 Dec,2020,main,60,Q2,c,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,4,4.0,written,absolute = gauge in space
+2020 Dec,2020,main,60,Q3,a.i,BE_continuity,BE,Continuity (velocities / flow rate),calc,2,2.0,written,blood flow total Q
+2020 Dec,2020,main,60,Q3,a.ii,BE_continuity,BE,Continuity (velocities / flow rate),calc,3,3.0,written,aorta velocity
+2020 Dec,2020,main,60,Q3,a.iii,BE_continuity,BE,Continuity (velocities / flow rate),calc,3,3.0,written,carotid area
+2020 Dec,2020,main,60,Q3,b.i,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,6,6.0,written,heart pressure via Bernoulli
+2020 Dec,2020,main,60,Q3,b.ii,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,6,6.0,written,is blood an ideal fluid
+2022 Dec,2022,main,60,Q1,a.i,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,wave period: variables & dims
+2022 Dec,2022,main,60,Q1,a.ii,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,wave period: Pi form
+2022 Dec,2022,main,60,Q1,a.iii,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,wave period: neglect Y
+2022 Dec,2022,main,60,Q1,b.i,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,beam vibration: variables & dims
+2022 Dec,2022,main,60,Q1,b.ii,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,beam vibration: Pi form
+2022 Dec,2022,main,60,Q1,b.iii,B1_buckingham,B1,Buckingham Pi,calc,2,2.0,written,beam vibration: EI product
+2022 Dec,2022,main,60,Q1,c.i,B1_continuity,B1,Conservation of mass (CV),calc,2,2.0,written,reducing bend V2
+2022 Dec,2022,main,60,Q1,c.ii,B1_momentum,B1,Linear momentum CV force,calc,3,3.0,written,reducing bend Fy
+2022 Dec,2022,main,60,Q1,c.iii,B1_momentum,B1,Linear momentum CV force,calc,3,3.0,written,reducing bend Fx
+2022 Dec,2022,main,60,Q2,a.i,ST_manometer,ST,Manometer / multi-fluid pressure,calc,4,4.0,written,piston + U-tube pressure
+2022 Dec,2022,main,60,Q2,a.ii,ST_manometer,ST,Manometer / multi-fluid pressure,calc,4,4.0,written,force on piston
+2022 Dec,2022,main,60,Q2,b.i,ST_gate_moment,ST,Gate: moment about hinge / opening condition,concept,2,2.0,written,gate FBD
+2022 Dec,2022,main,60,Q2,b.ii,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,3,3.0,written,glycerine force + CoP
+2022 Dec,2022,main,60,Q2,b.iii,ST_gate_force,ST,Gate: resultant force and/or CoP,derive,3,3.0,written,water force + CoP in h
+2022 Dec,2022,main,60,Q2,b.iv,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,4,4.0,written,h for zero force at B
+2022 Dec,2022,main,60,Q3,a.i,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,Pitot-static velocity
+2022 Dec,2022,main,60,Q3,a.ii,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,total vs static at inlet/throat
+2022 Dec,2022,main,60,Q3,b.i,BE_siphon_loss,BE,Siphon / friction head loss,derive,2,2.0,written,siphon V2 expression
+2022 Dec,2022,main,60,Q3,b.ii,BE_siphon_loss,BE,Siphon / friction head loss,calc,3,3.0,written,siphon flow rate
+2022 Dec,2022,main,60,Q3,b.iii,BE_siphon_loss,BE,Siphon / friction head loss,calc,5,5.0,written,siphon with friction
+2022 Dec,2022,main,60,Q3,c.i,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,3,3.0,written,fire hose inlet pressure
+2022 Dec,2022,main,60,Q3,c.ii,BE_flange,BE,Nozzle flange force (momentum + Bernoulli),calc,3,3.0,written,fire hose flange bolt force
+2023 Dec,2023,main,60,Q1,a,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,written,intensive vs extensive
+2023 Dec,2023,main,60,Q1,b.i,B1_momentum,B1,Linear momentum CV force,derive,4,4.0,written,T-junction CV sketch
+2023 Dec,2023,main,60,Q1,b.ii,B1_continuity,B1,Conservation of mass (CV),calc,4,4.0,written,"T-junction V2, V3"
+2023 Dec,2023,main,60,Q1,b.iii,B1_momentum,B1,Linear momentum CV force,calc,10,10.0,written,"T-junction Fx, Fy"
+2023 Dec,2023,main,60,Q2,a,ST_manometer,ST,Manometer / multi-fluid pressure,calc,8,8.0,written,seabed shell manometer -> patm
+2023 Dec,2023,main,60,Q2,b.i,ST_gate_force,ST,Gate: resultant force and/or CoP,derive,2,2.0,written,CoP in terms of h
+2023 Dec,2023,main,60,Q2,b.ii,ST_gate_force,ST,Gate: resultant force and/or CoP,derive,2,2.0,written,force in terms of h
+2023 Dec,2023,main,60,Q2,b.iii,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,4,4.0,written,h to open (bottom hinge)
+2023 Dec,2023,main,60,Q2,b.iv,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,4,4.0,written,h to open (top hinge)
+2023 Dec,2023,main,60,Q3,a,BE_cavitation,BE,Cavitation / vapour pressure,calc,6,6.0,written,tank height for throat cavitation
+2023 Dec,2023,main,60,Q3,b.i,BE_continuity,BE,Continuity (velocities / flow rate),calc,2,2.0,written,velocity ratio
+2023 Dec,2023,main,60,Q3,b.ii,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,calc,4,4.0,written,pressure difference from manometers
+2023 Dec,2023,main,60,Q3,b.iii,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,calc,4,4.0,written,flow rate
+2023 Dec,2023,main,60,Q3,c.i,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,Pitot-static velocity
+2023 Dec,2023,main,60,Q3,c.ii,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,velocity coefficient max
+2024 Dec,2024,main,60,Q1,a,B1_concepts,B1,Fluid-property & definition concepts,concept,1,1.0,written,compressible vs incompressible
+2024 Dec,2024,main,60,Q1,b.i,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,written,Newtonian + examples
+2024 Dec,2024,main,60,Q1,b.ii,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,written,non-Newtonian + examples
+2024 Dec,2024,main,60,Q1,c.i,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,2,2.0,written,Re definition
+2024 Dec,2024,main,60,Q1,c.ii,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,2,2.0,written,Re laminar/turbulent
+2024 Dec,2024,main,60,Q1,c.iii,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,1,1.0,written,Re when V doubles
+2024 Dec,2024,main,60,Q1,d,B1_buckingham,B1,Buckingham Pi,concept,2,2.0,written,repeating vs non-repeating
+2024 Dec,2024,main,60,Q1,e,B1_buckingham,B1,Buckingham Pi,calc,8,8.0,written,propeller thrust Pi groups
+2024 Dec,2024,main,60,Q2,a.i,ST_manometer,ST,Manometer / multi-fluid pressure,derive,5,5.0,written,differential manometer expression
+2024 Dec,2024,main,60,Q2,a.ii,ST_manometer,ST,Manometer / multi-fluid pressure,calc,3,3.0,written,pressure drop number
+2024 Dec,2024,main,60,Q2,a.iii,ST_manometer,ST,Manometer / multi-fluid pressure,concept,2,2.0,written,effect of taller manometer
+2024 Dec,2024,main,60,Q2,b.i,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,3,3.0,written,CoP on hinged gate
+2024 Dec,2024,main,60,Q2,b.ii,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,3,3.0,written,force on gate
+2024 Dec,2024,main,60,Q2,b.iii,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,4,4.0,written,force at bottom to keep closed
+2024 Dec,2024,main,60,Q3,a,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,4,4.0,written,"inviscid / ideal fluid, velocity profile"
+2024 Dec,2024,main,60,Q3,b.i,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,Pitot-static velocity
+2024 Dec,2024,main,60,Q3,b.ii,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,stagnation point
+2024 Dec,2024,main,60,Q3,b.iii,BE_pitot_lab,BE,Pitot-static / C-D duct lab,lab,2,2.0,written,duct flow & lowest static p
+2024 Dec,2024,main,60,Q3,c.i,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,3,3.0,written,pressurised tank: rise height
+2024 Dec,2024,main,60,Q3,c.ii,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,4,4.0,written,flow rate
+2024 Dec,2024,main,60,Q3,c.iii,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,3,3.0,written,static pressure in horizontal pipe
+2024 Resit,2024,resit,60,Q1,a,B1_concepts,B1,Fluid-property & definition concepts,concept,3,3.0,written,states of matter
+2024 Resit,2024,resit,60,Q1,b,B1_concepts,B1,Fluid-property & definition concepts,concept,3,3.0,written,viscid vs inviscid
+2024 Resit,2024,resit,60,Q1,c.i,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,2,2.0,written,Euler number definition
+2024 Resit,2024,resit,60,Q1,c.ii,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,2,2.0,written,Euler number significance
+2024 Resit,2024,resit,60,Q1,d,B1_momentum,B1,Linear momentum CV force,calc,10,10.0,written,"tap reaction forces x, z (with weight)"
+2025 Dec,2025,main,60,Q1,1.1,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,mcq,no-slip condition
+2025 Dec,2025,main,60,Q1,1.2,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,mcq,Newtonian fluid
+2025 Dec,2025,main,60,Q1,1.3,B1_dimnumbers,B1,"Dimensionless numbers (Re, Eu, Kn...) concepts",concept,2,2.0,mcq,Knudsen number
+2025 Dec,2025,main,60,Q1,1.4,B1_continuity,B1,Conservation of mass (CV),concept,2,2.0,mcq,continuity for steady CV
+2025 Dec,2025,main,60,Q1,1.5,B1_concepts,B1,Fluid-property & definition concepts,concept,2,2.0,mcq,specific gravity
+2025 Dec,2025,main,60,Q1,1.6A,B1_continuity,B1,Conservation of mass (CV),calc,2,2.0,written,tap V2
+2025 Dec,2025,main,60,Q1,1.6B,B1_momentum,B1,Linear momentum CV force,calc,8,8.0,written,tap flange forces (abs inlet p)
+2025 Dec,2025,main,60,Q2,2.1,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,2,2.0,mcq,Pascal's law
+2025 Dec,2025,main,60,Q2,2.2,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,2,2.0,mcq,false statement: pressure distribution
+2025 Dec,2025,main,60,Q2,2.3,ST_concepts,ST,"Statics concepts (Pascal, depth, CoP, gauge/abs)",concept,2,2.0,mcq,CoP below centroid
+2025 Dec,2025,main,60,Q2,2.4,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,2,2.0,mcq,flow descriptor: 2D non-uniform unsteady
+2025 Dec,2025,main,60,Q2,2.5,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,2,2.0,mcq,Re = 1e5 conclusion
+2025 Dec,2025,main,60,Q2,2.6,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",concept,2,2.0,mcq,false statement: inviscid flow
+2025 Dec,2025,main,60,Q2,2.7,ST_manometer,ST,Manometer / multi-fluid pressure,calc,4,4.0,mcq_calc,pressure at A: oil/water/air
+2025 Dec,2025,main,60,Q2,2.8,ST_gate_force,ST,Gate: resultant force and/or CoP,calc,4,4.0,mcq_calc,force on vertical gate
+2025 Dec,2025,main,60,Q2,2.9.i,BE_continuity,BE,Continuity (velocities / flow rate),calc,4,4.0,written,"nozzle V1, V2"
+2025 Dec,2025,main,60,Q2,2.9.ii,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,calc,6,6.0,written,gauge + abs p1 with assumptions
+2025 Dec,2025,main,60,Q2,2.9.iii,BE_flange,BE,Nozzle flange force (momentum + Bernoulli),calc,5,5.0,written,nozzle flange force
+2025 Dec,2025,main,60,Q2,2.9.iv,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,calc,5,5.0,written,manometer -> jet velocity
+2017 (slides),2017,slides,80,Q3,c,ST_gate_moment,ST,Gate: moment about hinge / opening condition,calc,10,7.5,written,"gate held by cable, hinged A"
+2017 (slides),2017,slides,80,Q4,c,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,6,4.5,written,"vertical variable-area pipe, gauges"
+2018 (slides),2018,slides,80,Q3,a,ST_pressure_depth,ST,Pressure vs depth / atmosphere,calc,3,2.25,written,"ear pop, 46 m lift"
+2018 (slides),2018,slides,80,Q3,b,ST_manometer,ST,Manometer / multi-fluid pressure,calc,6,4.5,written,"two pipes, SG 2.6 gauge fluid"
+2018 (slides),2018,slides,80,Q4,c,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,8,6.0,written,max Q before tube A overflows
+2019 (slides),2019,slides,80,Q4,b,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,calc,7,5.25,written,flow rate from large tank
+2019 (slides),2019,slides,80,Q4,c,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,calc,8,6.0,written,variable pipe manometer H

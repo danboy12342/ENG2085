@@ -1,0 +1,67 @@
+source,item,topic,block,topic_label,note
+Lecture B1-2 Fluid properties,spillway formula,B1_dims,B1,Dimensions / homogeneity,dimensional homogeneity
+Lecture B1-3 CV analysis 1,reducing bend,B1_continuity,B1,Conservation of mass (CV),"linear profile, find V3"
+Lecture B1-4 CV analysis 2,"elbow (0.5 m3/s, 23 kg)",B1_momentum,B1,Linear momentum CV force,velocities + flange force with weight
+B1 class examples,Ex 1 three-port device,B1_momentum,B1,Linear momentum CV force,"Rx, Ry, neglect gravity"
+B1 class examples,Ex 2 pipe dp/length Part 1,B1_buckingham,B1,Buckingham Pi,"rho, V, d repeating"
+B1 class examples,Ex 2 pipe dp/length Part 2,B1_similitude,B1,Similitude / model scaling,1/4-scale model
+B1 class examples,Ex 3 car drag Part a,B1_buckingham,B1,Buckingham Pi,"V, A, rho repeating"
+B1 class examples,Ex 3 car drag Part b-c,B1_similitude,B1,Similitude / model scaling,"model speed, prototype drag"
+B1 class example 1,dam spillway,B1_dims,B1,Dimensions / homogeneity,dimensional homogeneity
+B1 class example 2,reducing bend,B1_continuity,B1,Conservation of mass (CV),non-uniform inlet profile
+B1 class example 3,elbow,B1_momentum,B1,Linear momentum CV force,with weight of elbow + water
+Tutorial 1,P1 dimensions of groups,B1_dims,B1,Dimensions / homogeneity,
+Tutorial 1,P2 which group is dimensionless,B1_dims,B1,Dimensions / homogeneity,
+Tutorial 1,P3 stenosis constants,B1_dims,B1,Dimensions / homogeneity,
+Tutorial 1,P4 two fluid layers shear ratio,B1_viscosity,B1,Viscosity / shear-stress calculation,
+Tutorial 2,P1 jet engine fuel flow,B1_continuity,B1,Conservation of mass (CV),
+Tutorial 2,P2 syringe,B1_continuity,B1,Conservation of mass (CV),
+Tutorial 2,P3 conical flask,B1_continuity,B1,Conservation of mass (CV),
+Tutorial 3,P1 tank on cart,B1_momentum,B1,Linear momentum CV force,
+Tutorial 3,P2 reducer,B1_momentum,B1,Linear momentum CV force,
+Tutorial 3,P3 180 deg elbow,B1_momentum,B1,Linear momentum CV force,
+Tutorial 3,P4 horizontal tee,B1_momentum,B1,Linear momentum CV force,
+Tutorial 4,P1 belt Q,B1_buckingham,B1,Buckingham Pi,
+Tutorial 4,P2 airship drag,B1_similitude,B1,Similitude / model scaling,
+Tutorial 4,P3 flow over plate,B1_similitude,B1,Similitude / model scaling,
+Revision worked examples,1 elbow + nozzle,B1_momentum,B1,Linear momentum CV force,
+Revision worked examples,2 converging elbow 135 deg,B1_momentum,B1,Linear momentum CV force,
+Revision worked examples,3 pump pressure rise,B1_buckingham,B1,Buckingham Pi,
+Revision worked examples,4 elastic wire,B1_buckingham,B1,Buckingham Pi,
+Revision worked examples,5 oscillating pipe flow,B1_similitude,B1,Similitude / model scaling,
+Revision worked examples,6 two pipes manometer,ST_manometer,ST,Manometer / multi-fluid pressure,same figure as 2018 Q3b
+Revision worked examples,"7 containers A, B",ST_manometer,ST,Manometer / multi-fluid pressure,oil / mercury / water
+Revision worked examples,8 circular gate moment,ST_gate_moment,ST,Gate: moment about hinge / opening condition,
+Revision worked examples,9 seabed hatch,ST_gate_moment,ST,Gate: moment about hinge / opening condition,
+Revision worked examples,10 tank + nozzle + mercury manometer,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Revision worked examples,11 Venturi meter,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Revision worked examples,12 garden hose siphon,BE_siphon_loss,BE,Siphon / friction head loss,
+Lecture B2-2 Pressure distribution,Ex 1 lift ear pop (Exam 2018),ST_pressure_depth,ST,Pressure vs depth / atmosphere,
+Lecture B2-2 Pressure distribution,Ex 2 Kilimanjaro,ST_pressure_depth,ST,Pressure vs depth / atmosphere,
+Lecture B2-3 Manometry,pressure head,ST_pressure_depth,ST,Pressure vs depth / atmosphere,
+Lecture B2-3 Manometry,Exam 2018 Q3b two pipes,ST_manometer,ST,Manometer / multi-fluid pressure,
+Lecture B2-3 Manometry,Ex 2 slanted pipe mercury,ST_manometer,ST,Manometer / multi-fluid pressure,
+Lecture B2-4 Flat surface,Ex 1 swimming pool,ST_gate_force,ST,Gate: resultant force and/or CoP,
+Lecture B2-4 Flat surface,Exam 2017 Q3c force,ST_gate_force,ST,Gate: resultant force and/or CoP,
+Lecture B2-5 Submerged bodies,Exam 2017 Q3c cable,ST_gate_moment,ST,Gate: moment about hinge / opening condition,
+Lecture B2-5 Submerged bodies,Ex 1 triangular panel,ST_gate_force,ST,Gate: resultant force and/or CoP,force + CoP
+Lecture B2-6 Flow characteristics,Exam 2023 hinged gate,ST_gate_moment,ST,Gate: moment about hinge / opening condition,incl. 1.5 atm recompute
+Lecture B2-6 Flow characteristics,steady/unsteady classification,BE_flowchar,BE,"Flow characteristics concepts (steady, inviscid, Re)",
+Lecture B2-7 Bernoulli 1,Ex 1 contraction manometer,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Lecture B2-7 Bernoulli 1,Exam 2017 Q4c vertical pipe,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Lecture B2-8 Bernoulli 2,Ex 1 ramp channel,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Lecture B2-8 Bernoulli 2,Exam 2018 Q4c open tube A,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Lecture B2-9 Applications,Pitot-static probe,BE_pitot_lab,BE,Pitot-static / C-D duct lab,
+Lecture B2-9 Applications,Ex 1 impinging jets,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,stagnation point
+Lecture B2-9 Applications,Exam 2019 Q4b tank,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Lecture B2-9 Applications,Exam 2019 Q4c manometer H,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Tutorial 5,P1 Meriam blue manometer,ST_manometer,ST,Manometer / multi-fluid pressure,
+Tutorial 5,P2 door force + moment,ST_gate_moment,ST,Gate: moment about hinge / opening condition,
+Tutorial 5,P3 pressurised door,ST_gate_moment,ST,Gate: moment about hinge / opening condition,
+Tutorial 5,P4 variable specific weight,ST_gate_force,ST,Gate: resultant force and/or CoP,
+Tutorial 6,P1 contraction manometer,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Tutorial 6,P2 contraction manometer,BE_bern_manometer,BE,Bernoulli + manometer / Venturi,
+Tutorial 6,P3 nozzle Q and height,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Tutorial 6,P4 pipe flow rate,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Tutorial 6,P5 tanks hA,BE_bern_flow,BE,Bernoulli: flow rate / height in pipe-tank system,
+Tutorial 6,P6 suction device,BE_bern_pressure,BE,Bernoulli: pressure / head at a point,
